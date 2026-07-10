@@ -1,0 +1,46 @@
+*nvim-lua-calc.txt*        Evaluate Lua code in a buffer
+
+==============================================================================
+CONTENTS                                             *nvim-lua-calc-contents*
+
+1. Introduction                                      |nvim-lua-calc|
+2. Commands                                          |nvim-lua-calc-commands|
+3. Lua API                                           |nvim-lua-calc-api|
+
+==============================================================================
+INTRODUCTION                                         *nvim-lua-calc*
+
+nvim-lua-calc provides a single command for evaluating Lua code in the current
+buffer and replacing the selected text with the evaluation result.
+
+The plugin is intended to work like a lightweight calculator that can be used
+casually from normal mode while editing.
+
+==============================================================================
+COMMANDS                                             *nvim-lua-calc-commands*
+
+                                                        *:LCalc*
+:[range]LCalc
+        Evaluates the selected Lua expression or chunk.
+
+        If the selected text is an expression, it is evaluated as if prefixed by
+        `return`. If that fails to compile, the selected text is evaluated as a
+        Lua chunk.
+
+        The selection is replaced with:
+>
+        {source} = {result}
+<
+
+                                                        *:LCalc!*
+:[range]LCalc!
+        Evaluates the selected Lua expression or chunk and replaces the
+        selection with only the result.
+
+==============================================================================
+LUA API                                               *nvim-lua-calc-api*
+
+eval_range({ctx})                                     *nvim-lua-calc.eval_range()*
+        Command callback used by |:LCalc|.
+
+ vim:tw=78:ts=8:noet:ft=help:norl:
