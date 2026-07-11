@@ -1,10 +1,10 @@
 # nvim-lua-calc
 
-[日本語](README.ja.md)
-
 `nvim-lua-calc` is a small Neovim plugin that evaluates Lua code in the current buffer and replaces the selected text with the result.
 
 Its main purpose is to provide a calculator-like workflow that can be used casually from normal mode while editing text.
+
+(English / [日本語](README.ja.md))
 
 ## Requirements
 

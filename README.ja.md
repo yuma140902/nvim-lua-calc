@@ -1,10 +1,10 @@
 # nvim-lua-calc
 
-[English](README.md)
-
 `nvim-lua-calc` は、現在のバッファ内の Lua コードを評価し、選択したテキストをその結果で置き換える Neovim プラグインです。
 
 ノーマルモードから気軽に使える電卓のようなワークフローを提供することを目的としています。
+
+([English](README.md) / 日本語)
 
 ## 必要要件
 
